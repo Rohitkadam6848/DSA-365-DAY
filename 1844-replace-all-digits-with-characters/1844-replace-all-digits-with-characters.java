@@ -1,24 +1,15 @@
 class Solution {
-
-    public char shift(char ch,int n){
-        return (char)(ch+n);
-    }
-     
     public String replaceDigits(String s) {
-        StringBuilder sb=new StringBuilder();
 
-        for(int i=0;i<s.length();i++){
-            char ch=s.charAt(i);
+        char[] ch = s.toCharArray();
 
-            if(Character.isDigit(ch)){
-                ch=shift(s.charAt(i-1),ch-'0');
-                sb.append(ch);
-            }else{
-                sb.append(ch);
-            }
+        for (int i = 1; i < ch.length; i += 2) {
 
+            int shift = ch[i] - '0';
+
+            ch[i] = (char)(ch[i - 1] + shift);
         }
 
-        return sb.toString();
+        return new String(ch);
     }
 }
