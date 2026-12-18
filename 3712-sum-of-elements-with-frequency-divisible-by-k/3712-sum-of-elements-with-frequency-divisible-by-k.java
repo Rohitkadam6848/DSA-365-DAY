@@ -1,24 +1,28 @@
 class Solution {
     public int sumDivisibleByK(int[] nums, int k) {
-        int n=nums.length;
-        int ans=0;
 
-        HashMap<Integer,Integer> map=new HashMap<>();
+        int[] freq = new int[101];
 
         for(int num:nums){
-            map.put(num,map.getOrDefault(num,0)+1);
+
+            freq[num]++;
         }
 
-        for(int num : map.keySet()){
-            int freq= map.get(num);
+        int sum = 0;
 
-            if(freq%k==0){
-                ans+=freq*num;
+
+        for(int num:nums){
+
+
+            if(freq[num]%k==0){
+
+                sum += num;
             }
+
         }
 
-        return ans;
 
-
+        return sum;
+        
     }
 }
