@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0171-excel-sheet-column-number) |
+| [0319-bulb-switcher](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -697,4 +698,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0892-surface-area-of-3d-shapes](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0892-surface-area-of-3d-shapes) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
