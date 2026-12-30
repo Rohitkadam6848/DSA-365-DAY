@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0011-container-with-most-water) |
 | [0118-pascals-triangle](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0119-pascals-triangle-ii) |
 | [0137-single-number-ii](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0137-single-number-ii) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0011-container-with-most-water) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0392-is-subsequence) |
 | [0881-boats-to-save-people](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0881-boats-to-save-people) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0011-container-with-most-water) |
 | [0397-integer-replacement](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0397-integer-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0678-valid-parenthesis-string) |
 | [0881-boats-to-save-people](https://github.com/Rohitkadam6848/DSA-365-DAY/tree/master/0881-boats-to-save-people) |
